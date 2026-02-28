@@ -35,10 +35,10 @@ git push origin v0.1.0
 
 Atualização:
 
-1) Ajuste tokens em `src/`
-2) Bump em `package.json` (ex.: `0.1.1`)
-3) Commit
-4) Crie e faça push da tag `v0.1.1`
+1. Ajuste tokens em `src/`
+2. Bump em `package.json` (ex.: `0.1.1`)
+3. Commit
+4. Crie e faça push da tag `v0.1.1`
 
 ## Regras
 
